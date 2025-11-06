@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta actualizada según la imagen proporcionada -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="background">#F3F5F6</color> <!-- fondo suave gris -->
+    <color name="cardBackground">#FFFFFFFF</color>
+    <color name="greenDark">#083D2B</color> <!-- verde oscuro para botón e íconos -->
+    <color name="accentColor">#083D2B</color>
+    <color name="dividerColor">#E0E0E0</color>
+    <color name="secondaryText">#707070</color>
+    <color name="primaryColor">#FFFFFFFF</color>
+    <color name="secondaryColor">#FFFFFFFF</color>
+
+</resources>

@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    tools:context=".activities.RegisterActivity">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@color/cardBackground"
+        app:cardCornerRadius="8dp"
+        app:cardUseCompatPadding="true"
+        app:cardElevation="8dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        >
+
+        <LinearLayout
+            android:layout_width="360dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingLeft="32dp"
+            android:paddingRight="32dp"
+            android:paddingTop="28dp"
+            android:paddingBottom="20dp">
+
+            <!-- Icono centrado arriba -->
+            <ImageView
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_user_center"
+                android:contentDescription="@string/desc_user_icon"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="4dp"
+                android:adjustViewBounds="true"/>
+
+            <!-- Título -->
+            <TextView
+                android:id="@+id/tvRegisterTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/register_title"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@color/greenDark"
+                android:gravity="center" />
+
+            <View android:layout_width="match_parent" android:layout_height="18dp" />
+
+            <!-- Nombre completo (icono a la izquierda) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:src="@drawable/ic_user_small"
+                    android:contentDescription="@string/desc_user_icon_small"
+                    app:tint="@color/greenDark" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/label_fullname"
+                    android:textColor="@color/secondaryText"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/etFullName"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/rounded_edit_text"
+                android:paddingLeft="12dp"
+                android:paddingRight="12dp"
+                android:inputType="textPersonName"
+                android:hint="@string/hint_fullname"
+                android:autofillHints="name"
+                android:backgroundTint="@color/dividerColor" />
+
+            <View android:layout_width="match_parent" android:layout_height="12dp" />
+
+            <!-- Correo (icono) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:src="@drawable/ic_email_small"
+                    android:contentDescription="@string/desc_email_icon"
+                    app:tint="@color/greenDark" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/label_email"
+                    android:textColor="@color/secondaryText"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/etEmail"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/rounded_edit_text"
+                android:paddingLeft="12dp"
+                android:paddingRight="12dp"
+                android:inputType="textEmailAddress"
+                android:hint="@string/hint_email"
+                android:autofillHints="emailAddress"
+                android:backgroundTint="@color/dividerColor" />
+
+            <View android:layout_width="match_parent" android:layout_height="12dp" />
+
+            <!-- Contraseña (icono) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:src="@drawable/ic_lock_small"
+                    android:contentDescription="@string/desc_password_icon"
+                    app:tint="@color/greenDark" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/label_password"
+                    android:textColor="@color/secondaryText"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/etPassword"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/rounded_edit_text"
+                android:paddingLeft="12dp"
+                android:paddingRight="12dp"
+                android:inputType="textPassword"
+                android:hint="@string/hint_password"
+                android:autofillHints="password"
+                android:backgroundTint="@color/dividerColor" />
+
+            <TextView
+                android:id="@+id/tvPasswordHelp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/password_min"
+                android:textColor="@color/secondaryText"
+                android:textSize="12sp"
+                android:layout_marginTop="6dp" />
+
+            <View android:layout_width="match_parent" android:layout_height="12dp" />
+
+            <!-- Confirmar Contraseña (icono) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:src="@drawable/ic_lock_small"
+                    android:contentDescription="@string/desc_confirm_password_icon"
+                    app:tint="@color/greenDark" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/label_confirm_password"
+                    android:textColor="@color/secondaryText"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/etConfirmPassword"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/rounded_edit_text"
+                android:paddingLeft="12dp"
+                android:paddingRight="12dp"
+                android:inputType="textPassword"
+                android:hint="@string/hint_confirm_password"
+                android:autofillHints="password"
+                android:backgroundTint="@color/dividerColor" />
+
+            <View android:layout_width="match_parent" android:layout_height="18dp" />
+
+            <Button
+                android:id="@+id/btnRegister"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                app:backgroundTint="@color/greenDark"
+                android:background="@drawable/rounded_button_blue"
+                android:text="@string/btn_register"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:stateListAnimator="@null" />
+
+            <View android:layout_width="match_parent" android:layout_height="14dp" />
+
+            <TextView
+                android:id="@+id/tvHaveAccount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/have_account"
+                android:textColor="@color/secondaryText"
+                android:textSize="14sp"
+                android:gravity="center" />
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
